@@ -1,6 +1,6 @@
 ﻿using Microsoft.AspNetCore.SignalR;
 
-namespace SignalR.API
+namespace SignalR.API.Hubs
 {
     public class ChatHub : Hub
     {

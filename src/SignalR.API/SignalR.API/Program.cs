@@ -1,6 +1,4 @@
-
-
-using SignalR.API;
+using SignalR.API.Hubs;
 
 var builder = WebApplication.CreateBuilder(args);
 

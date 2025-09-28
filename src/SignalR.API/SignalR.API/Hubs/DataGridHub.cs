@@ -1,7 +1,7 @@
 ﻿using Microsoft.AspNetCore.SignalR;
 using SignalR.API.Models;
 
-namespace SignalR.API
+namespace SignalR.API.Hubs
 {
     public class DataGridHub : Hub
     {

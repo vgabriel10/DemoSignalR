@@ -24,7 +24,7 @@ namespace SignalR.Client
             {
                 Dispatcher.Invoke(() =>
                 {
-                    txtMensagens.AppendText($"{usuario}: {mensagem}{Environment.NewLine}");
+                    txtMensagens.AppendText($"{mensagem}{Environment.NewLine}");
                     txtMensagens.ScrollToEnd();
                 });
             });
@@ -67,11 +67,6 @@ namespace SignalR.Client
         private void BtnNovaTela_Click(object sender, RoutedEventArgs e)
         {
             var novaTela = new MainWindow();
-            double posX = this.Left + 200;
-            if (posX + novaTela.Width > SystemParameters.PrimaryScreenWidth)
-                posX = 50;
-
-            novaTela.Left = posX;
             novaTela.Show();
         }
 

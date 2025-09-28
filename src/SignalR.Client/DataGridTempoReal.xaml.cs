@@ -46,7 +46,6 @@ namespace SignalR.Client
         {
             var nome = txtNome.Text.Trim();
             var email = txtEmail.Text.Trim();
-
             var novoUsuario = new Usuario { Nome = nome, Email = email };
 
             try
